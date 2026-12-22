@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # Keep the original photos outside the published site.
+  command = "mkdir -p dist && cp index.html dist/"
+  publish = "dist"
